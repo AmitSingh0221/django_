@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/enterprise_rag_copilot_starter (1).iml" filepath="$PROJECT_DIR$/.idea/enterprise_rag_copilot_starter (1).iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/PROJECT.iml" filepath="$PROJECT_DIR$/.idea/PROJECT.iml" />
+>>>>>>> 4277d2f05cc63d2b02a205665fd61109864554af
     </modules>
   </component>
 </project>
