@@ -1,0 +1,14 @@
+Django>=5.2,<5.3
+djangorestframework>=3.16,<3.17
+django-cors-headers>=4.7,<5
+python-dotenv>=1.1,<2
+langchain>=0.3,<2
+langchain-community>=0.3,<1
+langchain-ollama>=0.3,<1
+langchain-chroma>=0.2,<1
+langchain-text-splitters>=0.3,<2
+langgraph>=0.2,<2
+chromadb>=1.0,<2
+pypdf>=5,<7
+python-docx>=1.1,<2
+tavily-python>=0.5,<1
